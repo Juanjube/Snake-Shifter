@@ -18,9 +18,8 @@ function createWindow() {
       contextIsolation: true
     }
   });
-  const path = require('path');
-  mainWindow.loadFile(
-    path.join(__dirname, 'index.html'));
+
+  mainWindow.loadFile('index.html');
 
   // F11 para pantalla completa
   mainWindow.webContents.on('before-input-event', (event, input) => {
