@@ -1,0 +1,12 @@
+# Dependencias
+node_modules/
+
+# Builds / ejecutables
+dist/
+out/
+*.exe
+*.dll
+
+# Otros
+*.log
+.DS_Store

@@ -1,0 +1,28 @@
+{
+  "name": "snake-shifter",
+  "version": "1.0.1",
+  "description": "Snake Shifter Game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^28.1.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.snake.shifter",
+    "productName": "Snake Shifter",
+    "win": {
+      "target": "nsis",
+      "icon": "Logo.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
