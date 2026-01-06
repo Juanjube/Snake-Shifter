@@ -8,3 +8,5 @@
    npm install
 3.Ejecutar:
   npm start
+4. descargar intalador 
+  npm run build
